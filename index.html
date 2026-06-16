@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petkim - Kurumsal Web Sitesi (Ödev)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="ust-uyari-alani">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <div class="borsa-bandi">
+        <div class="borsa-konteyner">
+            <span class="borsa-etiket"><i class="fa-solid fa-chart-line"></i> BİST CANLI VERİ:</span>
+            <div class="hisse-kutu" id="hisseKutusu">
+                <span class="hisse-kod">PETKM</span>
+                <span class="hisse-fiyat" id="hisseFiyat">24.12 TL</span>
+                <span class="hisse-degisim" id="hisseDegisim">+1.45%</span>
+                <span class="hisse-hacim" id="hisseHacim">Hacim: 1.2B TL</span>
+            </div>
+            <span class="borsa-saat"><i class="fa-regular fa-clock"></i> Anlık Güncelleniyor</span>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="header-konteyner">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/petkim-logo.png" alt="Petkim Logo" class="petkim-img-logo">
+                    <span class="socar-sub">a SOCAR company</span>
+                </a>
+            </div>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="active">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünlerimiz</a></li>
+                    <li><a href="surdurulebilirlik.html">Sürdürülebilirlik</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobil-menu-buton" id="mobilMenuButon">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="slider-alani">
+        <div class="slider-kapsayici">
+            <div class="slayt aktif" style="background-image: linear-gradient(rgba(0, 75, 135, 0.85), rgba(0, 40, 75, 0.9)), url('images/slider1.jpg');">
+                <div class="hero-icerik">
+                    <h1>Türkiye'nin İlk ve Tek Entegre Petrokimya Üreticisi</h1>
+                    <p>Nafta hammadde girdisinden yola çıkarak plastik, tekstil, ambalaj ve boya sanayisinin ihtiyaç duyduğu temel petrokimyasal maddeleri üretiyoruz.</p>
+                    <a href="urunler.html" class="btn-hero">Ürün Gruplarımızı İnceleyin <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="slayt" style="background-image: linear-gradient(rgba(0, 75, 135, 0.85), rgba(0, 40, 75, 0.9)), url('images/slider2.jpg');">
+                <div class="hero-icerik">
+                    <h1>Geleceğin Sanayi Hammaddelerini Şekillendiriyoruz</h1>
+                    <p>Gelişmiş Ar-Ge merkezimiz ve inovatif çözümlerimizle, küresel standartlarda yüksek katma değerli kimyasal ürünler geliştiriyoruz.</p>
+                    <a href="hakkimizda.html" class="btn-hero">Kurumsal Vizyonumuz <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="slayt" style="background-image: linear-gradient(rgba(0, 75, 135, 0.85), rgba(0, 40, 75, 0.9)), url('images/slider3.jpg');">
+                <div class="hero-icerik">
+                    <h1>Sürdürülebilir Üretim ve Temiz Enerji Gücü</h1>
+                    <p>Petkim RES (Rüzgar Enerji Santrali) yatırımlarımızla karbon ayak izimizi azaltıyor, sanayide yeşil dönüşüme öncülük ediyoruz.</p>
+                    <a href="surdurulebilirlik.html" class="btn-hero">Sürdürülebilirlik Çalışmalarımız <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <button class="slider-nav sol" id="prevSlayt"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-nav sag" id="nextSlayt"><i class="fa-solid fa-chevron-right"></i></button>
+
+        <div class="slider-noktalar">
+            <span class="nokta aktif" data-index="0"></span>
+            <span class="nokta" data-index="1"></span>
+            <span class="nokta" data-index="2"></span>
+        </div>
+    </section>
+
+    <main class="ana-icerik">
+        <section class="urun-gruplari">
+            <div class="bolum-baslik">
+                <h2>Sanayinin Temel Girdilerini Üretiyoruz</h2>
+                <p>Aliağa entegre üretim tesislerimizde, modern hayatın her alanına dokunan nitelikli hammaddeler geliştiriyoruz.</p>
+            </div>
+
+            <div class="kartlar-konteyner">
+                <div class="urun-kart">
+                    <div class="kart-ikon"><i class="fa-solid fa-cubes"></i></div>
+                    <h3>Termoplastikler</h3>
+                    <p>Polietilen (PETİLEN), Polipropilen (PETOPLEN) ve PVC (PETVİNİL) ürünlerimizle ambalaj, boru imalatı ve plastik sanayisine yön veriyoruz.</p>
+                    <a href="urunler.html" class="kart-link">Ürün Detayları <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="urun-kart">
+                    <div class="kart-ikon"><i class="fa-solid fa-flask-vial"></i></div>
+                    <h3>Sıvı Kimyasallar & Elyaflar</h3>
+                    <p>Monoetilen Glikol (MEG) ve Saf Tereftalik Asit (PTA) üretimiyle tekstil, polyester elyaf, sentetik iplik sektörlerini besliyoruz.</p>
+                    <a href="urunler.html" class="kart-link">Ürün Detayları <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="urun-kart">
+                    <div class="kart-ikon"><i class="fa-solid fa-ship"></i></div>
+                    <h3>Lojistik & Altyapı Hizmetleri</h3>
+                    <p>Ege Bölgesi'nin en büyük entegre konteyner limanı olan SOCAR Terminal (Petlim) ile sanayicilere dünya standartlarında lojistik destek sağlıyoruz.</p>
+                    <a href="urunler.html" class="kart-link">Hizmet Detayları <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="finans-bolumu">
+            <div class="bolum-baslik">
+                <h2>Yatırımcı İlişkileri & Mali Göstergeler</h2>
+                <p>Petkim A.Ş. Kamuyu Aydınlatma Platformu (KAP) verilerine göre özet konsolide bilanço kırılımları.</p>
+            </div>
+
+            <div class="finans-kapsayici">
+                <div class="finans-tablo-kutu">
+                    <h3><i class="fa-solid fa-file-invoice-dollar"></i> Özet Finansal Tablo (Milyon TL)</h3>
+                    <table class="mali-tablo">
+                        <thead>
+                            <tr>
+                                <th>Kalem Bilgisi</th>
+                                <th>2026/03 (Çeyrek)</th>
+                                <th>Değişim</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dönen Varlıklar</td>
+                                <td>42.150</td>
+                                <td class="borsa-yukari"><i class="fa-solid fa-caret-up"></i> %12</td>
+                            </tr>
+                            <tr>
+                                <td>Duran Varlıklar</td>
+                                <td>68.420</td>
+                                <td class="borsa-yukari"><i class="fa-solid fa-caret-up"></i> %8</td>
+                            </tr>
+                            <tr>
+                                <td>Net Satışlar</td>
+                                <td>28.340</td>
+                                <td class="borsa-yukari"><i class="fa-solid fa-caret-up"></i> %15</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Net Dönem Kârı</strong></td>
+                                <td><strong>3.850</strong></td>
+                                <td class="borsa-yukari"><i class="fa-solid fa-caret-up"></i> %22</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="rasyo-kartlar">
+                    <div class="rasyo-kart">
+                        <h4>F/K Oranı (Fiyat/Kazanç)</h4>
+                        <div class="rasyo-deger">7.42</div>
+                        <p>Sektör ortalamasına göre iskontolu çarpan analizi.</p>
+                    </div>
+                    <div class="rasyo-kart">
+                        <h4>PD/DD Oranı</h4>
+                        <div class="rasyo-deger">1.85</div>
+                        <p>Piyasa Değeri / Defter Değeri rasyosu.</p>
+                    </div>
+                    <div class="rasyo-kart">
+                        <h4>Yabancı Para Pozisyonu</h4>
+                        <div class="rasyo-deger" style="color: #2ecc71;">+4.2B TL</div>
+                        <p>Kur riskine karşı güçlü net döviz pozisyonu.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="istirakler-bolumu" style="margin-bottom: 60px;">
+            <div class="bolum-baslik">
+                <h2>Entegre Değer Zincirimiz ve Altyapı Gücümüz</h2>
+                <p>Sadece üretmiyor, lojistik ve depolama altyapımızla hammadde arz güvenliğini küresel ölçekte güvenceye alıyoruz.</p>
+            </div>
+
+            <div class="kartlar-konteyner">
+                <div class="urun-kart" style="text-align: left; padding: 25px;">
+                    <div class="kart-ikon" style="text-align: center;"><i class="fa-solid fa-anchor"></i></div>
+                    <h3 style="color: #004B87; margin-bottom: 10px;">SOCAR Terminal (Petkim Limanı)</h3>
+                    <p style="font-size: 13.5px; color: #555; text-align: justify; margin-bottom: 0;">Ege Bölgesi'nin en büyük entegre konteyner limanı olarak, 1,5 milyon TEU yıllık kapasitesiyle Türkiye'nin dış ticaret kapısı konumundadır.</p>
+                </div>
+
+                <div class="urun-kart" style="text-align: left; padding: 25px;">
+                    <div class="kart-ikon" style="text-align: center;"><i class="fa-solid fa-warehouse"></i></div>
+                    <h3 style="color: #004B87; margin-bottom: 10px;">SOCAR Depolama Tesisleri</h3>
+                    <p style="font-size: 13.5px; color: #555; text-align: justify; margin-bottom: 0;">Aliağa Yarımadası'nda yer alan dev sıvı ve gaz depolama tank ünitelerimizle, sanayinin hammadde sürekliliğini koruyoruz.</p>
+                </div>
+
+                <div class="urun-kart" style="text-align: left; padding: 25px;">
+                    <div class="kart-ikon" style="text-align: center;"><i class="fa-solid fa-charging-station"></i></div>
+                    <h3 style="color: #004B87; margin-bottom: 10px;">Dijital Dönüşüm & Akıllı Fabrikalar</h3>
+                    <p style="font-size: 13.5px; color: #555; text-align: justify; margin-bottom: 0;">15 entegre fabrikamızda yapay zeka destekli süreç optimizasyonu ve IoT sensör ağları kullanarak üretim verimliliğini maksimuma çıkarıyoruz.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="haberler-bolumu" style="margin-bottom: 60px;">
+            <div class="bolum-baslik">
+                <h2>Haberler & Kurumsal Gelişmeler</h2>
+                <p>Petkim dünyasından en son haberler, sürdürülebilirlik başarıları ve kurumsal duyurular.</p>
+            </div>
+
+            <div class="kartlar-konteyner">
+                <div class="urun-kart" style="text-align: left; padding: 0; overflow: hidden; border-top: none; background: #ffffff;">
+                    <div style="height: 180px; background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('images/slider1.jpg'); background-size: cover; background-position: center;"></div>
+                    <div style="padding: 20px;">
+                        <span style="font-size: 11px; color: #00A3E0; font-weight: 700; text-transform: uppercase;"><i class="fa-regular fa-calendar"></i> Haziran 2026</span>
+                        <h4 style="color: #004B87; margin: 8px 0 12px 0; font-size: 16px; font-weight: 700;">Petkim Sürdürülebilirlik Endeksi'nde Zirvedeki Yerini Korudu</h4>
+                        <p style="font-size: 13px; color: #666; line-height: 1.5; margin-bottom: 0;">Yenilenebilir enerji yatırımları ve sıfır atık projeleriyle karbon ayak izimizi azaltan Petkim, BİST Sürdürülebilirlik Endeksi'ndeki güçlü puanını tazeledi.</p>
+                    </div>
+                </div>
+
+                <div class="urun-kart" style="text-align: left; padding: 0; overflow: hidden; border-top: none; background: #ffffff;">
+                    <div style="height: 180px; background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('images/slider2.jpg'); background-size: cover; background-position: center;"></div>
+                    <div style="padding: 20px;">
+                        <span style="font-size: 11px; color: #00A3E0; font-weight: 700; text-transform: uppercase;"><i class="fa-regular fa-calendar"></i> Mayıs 2026</span>
+                        <h4 style="color: #004B87; margin: 8px 0 12px 0; font-size: 16px; font-weight: 700;">Ar-Ge Merkezimizden Yeni Yüksek Katma Değerli Polimer Formülü</h4>
+                        <p style="font-size: 13px; color: #666; line-height: 1.5; margin-bottom: 0;">Petkim inovasyon ekipleri, ambalaj sanayisinde plastik kullanım oranını %15 düşüren yeni yerli polimer hammadde geliştirdi.</p>
+                    </div>
+                </div>
+
+                <div class="urun-kart" style="text-align: left; padding: 0; overflow: hidden; border-top: none; background: #ffffff;">
+                    <div style="height: 180px; background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('images/slider3.jpg'); background-size: cover; background-position: center;"></div>
+                    <div style="padding: 20px;">
+                        <span style="font-size: 11px; color: #00A3E0; font-weight: 700; text-transform: uppercase;"><i class="fa-regular fa-calendar"></i> Nisan 2026</span>
+                        <h4 style="color: #004B87; margin: 8px 0 12px 0; font-size: 16px; font-weight: 700;">Aliağa Tesislerinde Dijital İkiz Teknolojisine Geçildi</h4>
+                        <p style="font-size: 13px; color: #666; line-height: 1.5; margin-bottom: 0;">Fabrikaların yapay zeka destekli dijital ikiz simülasyonları sayesinde, üretim hatlarındaki olası arızalar önceden tespit ediliyor.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="galeri-bolumu" style="margin-bottom: 60px;">
+            <div class="bolum-baslik">
+                <h2>Üretim Tesislerimizden Kareler</h2>
+                <p>Aliağa entegre üretim yarımadası, laboratuvar birimleri ve lojistik sahalarımızdan teknik detaylar.</p>
+            </div>
+
+            <div class="galeri-konteyner">
+                <div class="galeri-blok">
+                    <div class="galeri-kart">
+                        <img src="images/galeri1.jpg" alt="Petkim Aliağa Tesisleri">
+                        <div class="galeri-overlay"><span>Entegre Fabrikalar</span></div>
+                    </div>
+                    <h4>Aliağa Üretim Üssü</h4>
+                    <p>15 entegre fabrikamızla Türkiye'nin hammadde ihtiyacının güvenli kalbini oluşturuyoruz.</p>
+                </div>
+
+                <div class="galeri-blok">
+                    <div class="galeri-kart">
+                        <img src="images/galeri2.jpg" alt="Petkim Ar-Ge ve Laboratuvar">
+                        <div class="galeri-overlay"><span>Ar-Ge ve İnovasyon</span></div>
+                    </div>
+                    <h4>Polimer Laboratuvarı</h4>
+                    <p>Yüksek katma değerli tescilli ürün formüllerimizi yerli mühendislik gücümüzle geliştiriyoruz.</p>
+                </div>
+
+                <div class="galeri-blok">
+                    <div class="galeri-kart">
+                        <img src="images/galeri3.jpg" alt="Petkim Yenilenebilir Enerji">
+                        <div class="galeri-overlay"><span>Yeşil Enerji Yatırımı</span></div>
+                    </div>
+                    <h4>Rüzgar Enerji Santrali</h4>
+                    <p>51 MW gücündeki RES yatırımlarımızla üretim hatlarımıza çevre dostu elektrik sağlıyoruz.</p>
+                </div>
+
+                <div class="galeri-blok">
+                    <div class="galeri-kart">
+                        <img src="images/galeri4.jpg" alt="SOCAR Terminal Liman Sahası">
+                        <div class="galeri-overlay"><span>Uluslararası Lojistik</span></div>
+                    </div>
+                    <h4>SOCAR Terminal Limanı</h4>
+                    <p>Ege Bölgesi'nin en dev konteyner limanından küresel pazarlara kesintisiz sevkiyat yapıyoruz.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sayac-bolumu">
+            <div class="sayac-konteyner">
+                <div class="sayac-kutu">
+                    <i class="fa-solid fa-weight-hanging"></i>
+                    <div class="sayac-sayi" data-target="3.6" data-decimals="1" data-suffix=" Milyon Ton">0</div>
+                    <p>Yıllık Brüt Üretim Kapasitesi</p>
+                </div>
+                <div class="sayac-kutu">
+                    <i class="fa-solid fa-industry"></i>
+                    <div class="sayac-sayi" data-target="15" data-decimals="0">0</div>
+                    <p>Entegre Üretim Fabrikası</p>
+                </div>
+                <div class="sayac-kutu">
+                    <i class="fa-solid fa-wind"></i>
+                    <div class="sayac-sayi" data-target="51" data-decimals="0" data-suffix=" MW">0</div>
+                    <p>Petkim RES Temiz Enerji Gücü</p>
+                </div>
+                <div class="sayac-kutu">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <div class="sayac-sayi" data-target="1965" data-decimals="0">0</div>
+                    <p>Sektördeki Güven dolu Yıllar</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-konteyner">
+            <div class="footer-kolon">
+                <h3>PETKİM A.Ş.</h3>
+                <p>Türkiye'nin ilk ve tek entegre petrokimya üreticisi olarak, SOCAR çatısı altında yerli üretime ve ülke ekonomisine değer katmaya devam ediyoruz.</p>
+                <div class="sosyal-medya">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-kolon">
+                <h3>Kurumsal Menü</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünlerimiz</a></li>
+                    <li><a href="surdurulebilirlik.html">Sürdürülebilirlik</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-kolon">
+                <h3>Müşteri Danışma Hattı</h3>
+                <p style="font-size: 18px; color: #00A3E0; font-weight: bold; margin-bottom: 10px;"><i class="fa-solid fa-headset"></i> 444 9 727</p>
+                <p><i class="fa-solid fa-envelope"></i> info@petkim.com.tr</p>
+                <p><i class="fa-solid fa-location-dot"></i> Siteler Mah. Necmettin Giritlioğlu Cd. SOCAR Türkiye Yönetim Binası No:6/1 Aliağa / İzmir</p>
+            </div>
+        </div>
+
+        <div class="footer-alt">
+            <p>&copy; 2026 Petkim. Tüm hakları saklıdır. | Bu site Eskişehir Osmangazi Üniversitesi Web Tasarım dersi final projesidir.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,363 @@
+/* ==========================================
+   1. GENEL AYARLAR & SIFIRLAMA (RESET)
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    padding-top: 20px; 
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ==========================================
+   2. SABİT ÜST UYARI ALANI
+   ========================================== */
+.ust-uyari-alani {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    background-color: #d9534f; 
+    color: #ffffff; 
+    text-align: center;
+    font-size: 11px;
+    line-height: 20px;
+    font-weight: bold;
+    z-index: 9999;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   3. CANLI BORSA VERİ BANDI
+   ========================================== */
+.borsa-bandi {
+    background-color: #00284b; 
+    color: #ffffff;
+    padding: 8px 0;
+    font-size: 13px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: sticky;
+    top: 20px; 
+    z-index: 998;
+}
+
+.borsa-konteyner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0 20px;
+}
+
+.borsa-etiket {
+    font-weight: 700;
+    color: #00A3E0; 
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.hisse-kutu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 2px 12px;
+    border-radius: 4px;
+}
+
+.hisse-kod { font-weight: 800; color: #ffffff; }
+.hisse-fiyat { font-weight: 600; }
+.hisse-degisim { font-weight: 700; padding: 1px 6px; border-radius: 3px; font-size: 12px; }
+.borsa-yukari { color: #2ecc71; } 
+.borsa-asagi { color: #e74c3c; }  
+.hisse-hacim { font-size: 11px; color: #a3b8cc; }
+.borsa-saat { margin-left: auto; font-size: 11px; color: #a3b8cc; }
+
+/* ==========================================
+   4. HEADER & NAVİGASYON (MENÜ) ALANI
+   ========================================== */
+.site-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 52px; 
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.header-konteyner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 20px;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.petkim-img-logo {
+    height: 42px; 
+    width: auto;
+    object-fit: contain;
+}
+
+.socar-sub {
+    font-size: 11px;
+    color: #718096;
+    font-weight: 600;
+    align-self: flex-end;
+    margin-bottom: 4px;
+    border-left: 1px solid #cbd5e1;
+    padding-left: 8px;
+}
+
+.nav-menu ul { display: flex; gap: 25px; }
+
+.nav-menu a {
+    color: #4A5568;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 8px 0;
+    position: relative;
+}
+
+.nav-menu a:hover, .nav-menu a.active { color: #004B87; }
+
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; width: 0; height: 2px;
+    background-color: #00A3E0;
+    transition: width 0.3s ease;
+}
+
+.nav-menu a:hover::after, .nav-menu a.active::after { width: 100%; }
+
+.mobil-menu-buton {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #004B87;
+    cursor: pointer;
+}
+
+/* ==========================================
+   5. HERO & SLIDER ALANLARI
+   ========================================== */
+.slider-alani {
+    position: relative;
+    height: 70vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider-kapsayici { width: 100%; height: 100%; position: relative; }
+
+.slayt {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-size: cover; background-position: center; background-repeat: no-repeat;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: #ffffff; padding: 0 20px;
+    opacity: 0; visibility: hidden;
+    transition: opacity 0.8s ease, visibility 0.8s ease; z-index: 1;
+}
+
+.slayt.aktif { opacity: 1; visibility: visible; z-index: 2; }
+
+.hero-icerik { max-width: 800px; transform: translateY(20px); transition: transform 0.8s ease; }
+.slayt.aktif .hero-icerik { transform: translateY(0); }
+
+.hero-icerik h1 { font-size: 42px; font-weight: 700; margin-bottom: 20px; letter-spacing: 0.5px; }
+.hero-icerik p { font-size: 18px; margin-bottom: 30px; opacity: 0.9; }
+
+.btn-hero {
+    background-color: #00A3E0; color: #ffffff;
+    padding: 12px 28px; border-radius: 4px; font-weight: 600;
+    display: inline-flex; align-items: center; gap: 10px;
+    box-shadow: 0 4px 15px rgba(0, 163, 224, 0.3);
+}
+.btn-hero:hover { background-color: #0082B3; transform: translateY(-2px); }
+
+.slider-nav {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    background: rgba(0, 75, 135, 0.4); color: #ffffff;
+    border: none; width: 50px; height: 50px; border-radius: 50%;
+    font-size: 20px; cursor: pointer; z-index: 10; transition: background 0.3s ease;
+    display: flex; align-items: center; justify-content: center;
+}
+.slider-nav:hover { background: rgba(0, 75, 135, 0.9); }
+.slider-nav.sol { left: 20px; } .slider-nav.sag { right: 20px; }
+
+.slider-noktalar {
+    position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%);
+    display: flex; gap: 10px; z-index: 10;
+}
+.nokta {
+    width: 12px; height: 12px; background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%; cursor: pointer; transition: background 0.3s ease, transform 0.3s ease;
+}
+.nokta.aktif { background: #00A3E0; transform: scale(1.2); }
+
+.ic-sayfa-hero {
+    background-size: cover; background-position: center; background-repeat: no-repeat;
+    padding: 80px 20px; text-align: center; color: #ffffff;
+    width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.ic-sayfa-hero h1 { font-size: 38px; font-weight: 700; margin-bottom: 15px; max-width: 900px; text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4); }
+.ic-sayfa-hero p { font-size: 17px; opacity: 0.95; max-width: 750px; margin: 0 auto; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4); }
+
+/* ==========================================
+   6. ANA İÇERİK ALANI & KARTLAR
+   ========================================== */
+.ana-icerik { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+
+.bolum-baslik { text-align: center; margin-bottom: 50px; }
+.bolum-baslik h2 { font-size: 32px; color: #004B87; margin-bottom: 10px; }
+.bolum-baslik p { color: #666; font-size: 16px; }
+
+.kartlar-konteyner {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; margin-bottom: 60px;
+}
+
+.urun-kart {
+    background: #ffffff; padding: 40px 30px; border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: center; border-top: 4px solid #004B87;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.urun-kart:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); border-top-color: #00A3E0; }
+
+.kart-ikon { font-size: 40px; color: #00A3E0; margin-bottom: 20px; }
+.urun-kart h3 { font-size: 20px; color: #333; margin-bottom: 15px; }
+.urun-kart p { color: #666; font-size: 14px; margin-bottom: 20px; }
+.kart-link { color: #004B87; font-weight: 600; font-size: 14px; display: inline-flex; align-items: center; gap: 5px; }
+.kart-link:hover { color: #00A3E0; }
+
+/* HOVER PARLAMA EFEKTİ (Lojistik ve Ürün Liste Kartları İçin) */
+.urun-liste-kart {
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+.urun-liste-kart:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 12px 30px rgba(0, 75, 135, 0.25) !important; 
+}
+
+/* ==========================================
+   7. YATIRIMCI İLİŞKİLERİ & FİNANS TABLOSU
+   ========================================== */
+.finans-bolumu { margin-bottom: 60px; }
+.finans-kapsayici { display: grid; grid-template-columns: 2fr 1fr; gap: 30px; }
+
+.finans-tablo-kutu { background: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+.finans-tablo-kutu h3 { color: #004B87; margin-bottom: 20px; font-size: 18px; display: flex; align-items: center; gap: 10px; }
+
+.mali-tablo { width: 100%; border-collapse: collapse; text-align: left; font-size: 15px; }
+.mali-tablo th { background-color: #f8f9fa; color: #004B87; font-weight: 700; padding: 12px; border-bottom: 2px solid #cbd5e1; }
+.mali-tablo td { padding: 14px 12px; border-bottom: 1px solid #e2e8f0; color: #4a5568; }
+.mali-tablo tr:hover { background-color: #f1f5f9; }
+
+.rasyo-kartlar { display: flex; flex-direction: column; gap: 15px; }
+.rasyo-kart { background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-right: 4px solid #00A3E0; }
+.rasyo-kart h4 { font-size: 14px; color: #718096; margin-bottom: 5px; }
+.rasyo-kart .rasyo-deger { font-size: 24px; font-weight: 700; color: #004B87; margin-bottom: 5px; }
+.rasyo-kart p { font-size: 12px; color: #a0aec0; line-height: 1.4; }
+
+/* ==========================================
+   8. SAYAÇ / İSTATİSTİK BÖLÜMÜ
+   ========================================== */
+.sayac-bolumu { background-color: #004B87; color: #ffffff; border-radius: 8px; padding: 40px 20px; margin-bottom: 40px; }
+.sayac-konteyner { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center; }
+.sayac-kutu i { font-size: 32px; color: #00A3E0; margin-bottom: 10px; }
+.sayac-sayi { font-size: 28px; font-weight: 700; margin-bottom: 5px; }
+.sayac-kutu p { font-size: 14px; opacity: 0.8; }
+
+/* ==========================================
+   9. GALERİ BÖLÜMÜ
+   ========================================== */
+.galeri-konteyner { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; width: 100%; }
+.galeri-blok { background: #ffffff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); display: flex; flex-direction: column; width: 100%; overflow: hidden; }
+.galeri-kart { position: relative; height: 180px; width: 100%; border-radius: 6px; overflow: hidden; }
+.galeri-kart img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+.galeri-kart:hover img { transform: scale(1.08); }
+
+/* ==========================================
+   10. FOOTER ALANI
+   ========================================== */
+.site-footer { background-color: #0c1a30; color: #cdffff; padding-top: 60px; margin-top: 60px; }
+.footer-konteyner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; padding: 0 20px 40px 20px; }
+.footer-kolon h3 { color: #ffffff; font-size: 18px; margin-bottom: 20px; position: relative; padding-bottom: 10px; }
+.footer-kolon h3::after { content: ''; position: absolute; bottom: 0; left: 0; width: 40px; height: 2px; background-color: #00A3E0; }
+.footer-kolon p { font-size: 14px; line-height: 1.8; color: #a3b8cc; }
+.footer-kolon ul { display: flex; flex-direction: column; gap: 12px; }
+.footer-kolon ul a { color: #a3b8cc; font-size: 14px; }
+.footer-kolon ul a:hover { color: #ffffff; padding-left: 5px; }
+
+.sosyal-medya { display: flex; gap: 15px; margin-top: 20px; }
+.sosyal-medya a { color: #ffffff; background-color: rgba(255,255,255,0.05); width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 50%; }
+.sosyal-medya a:hover { background-color: #00A3E0; color: #ffffff; }
+
+.footer-alt { border-top: 1px solid rgba(255,255,255,0.05); text-align: center; padding: 20px; font-size: 13px; color: #718096; }
+
+/* ==========================================
+   11. RESPONSIVE (MOBİL UYUMLULUK) AYARLARI
+   ========================================== */
+@media (max-width: 768px) {
+    .mobil-menu-buton { display: block; }
+    .nav-menu {
+        position: absolute; top: 100%; left: -100%; width: 100%;
+        background-color: #ffffff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: left 0.4s ease;
+        z-index: 999;
+    }
+    .nav-menu.mobil-aktif { left: 0; }
+    .nav-menu ul { flex-direction: column; padding: 20px; gap: 15px; }
+    .ust-uyari-alani {
+        height: auto;
+        min-height: 24px;
+        padding: 8px 12px;
+        line-height: 1.4;
+        font-size: 12px;
+    }
+    .borsa-bandi {
+        top: 44px;
+        font-size: 11px;
+    }
+    .site-header { top: 84px; }
+    body { padding-top: 44px; }
+    .hero-icerik h1 { font-size: 30px; }
+    .hero-icerik p { font-size: 15px; }
+    .ic-sayfa-hero h1 { font-size: 26px; }
+    .borsa-saat { display: none; }
+    .finans-kapsayici { grid-template-columns: 1fr; }
+    
+    /* YENİ EKLENEN YAPILAR İÇİN MOBİL AYARLAR */
+    .baskan-mesaji-bolumu { grid-template-columns: 1fr !important; }
+    .iletisim-kapsayici { grid-template-columns: 1fr !important; }
+    .urun-liste-kart { grid-template-columns: 1fr !important; text-align: center; }
+    .urun-liste-kart img { height: auto; max-height: 250px; }
+    .atik-basvuru-alani form div { grid-template-columns: 1fr !important; }
+}

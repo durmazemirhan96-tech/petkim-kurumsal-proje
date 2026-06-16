@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Petkim Kurumsal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="ust-uyari-alani">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <div class="borsa-bandi">
+        <div class="borsa-konteyner">
+            <span class="borsa-etiket"><i class="fa-solid fa-chart-line"></i> BİST CANLI VERİ:</span>
+            <div class="hisse-kutu" id="hisseKutusu">
+                <span class="hisse-kod">PETKM</span>
+                <span class="hisse-fiyat" id="hisseFiyat">24.12 TL</span>
+                <span class="hisse-degisim" id="hisseDegisim">+1.45%</span>
+                <span class="hisse-hacim" id="hisseHacim">Hacim: 1.2B TL</span>
+            </div>
+            <span class="borsa-saat"><i class="fa-regular fa-clock"></i> Anlık Güncelleniyor</span>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="header-konteyner">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/petkim-logo.png" alt="Petkim Logo" class="petkim-img-logo">
+                    <span class="socar-sub">a SOCAR company</span>
+                </a>
+            </div>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünlerimiz</a></li>
+                    <li><a href="surdurulebilirlik.html">Sürdürülebilirlik</a></li>
+                    <li><a href="iletisim.html" class="active">İletişim</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobil-menu-buton" id="mobilMenuButon">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="ic-sayfa-hero" style="background-image: linear-gradient(rgba(0, 75, 135, 0.85), rgba(0, 40, 75, 0.9)), url('images/slider1.jpg');">
+        <h1>Bizimle İletişime Geçin</h1>
+        <p>Sorularınız, önerileriniz ve kurumsal hammadde talepleriniz için uzman ekiplerimizle bağ kurun.</p>
+    </section>
+
+    <main class="ana-icerik">
+        
+        <section class="bolum-baslik">
+            <h2>İletişim Formu ve Genel Merkez</h2>
+            <p>Aşağıdaki formu doldurarak mesajınızı doğrudan kurumsal iletişim birimimize iletebilirsiniz.</p>
+        </section>
+
+        <div class="iletisim-kapsayici" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; margin-bottom: 60px;">
+            
+            <div class="iletisim-bilgi-kutusu" style="background: #ffffff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 4px solid #004B87;">
+                <h3 style="color: #004B87; font-size: 22px; margin-bottom: 25px;"><i class="fa-solid fa-building" style="color: #00A3E0; margin-right: 10px;"></i> Aliağa Genel Müdürlük</h3>
+                
+                <div style="margin-bottom: 20px;">
+                    <p style="font-weight: bold; color: #333; margin-bottom: 5px;"><i class="fa-solid fa-location-dot" style="color: #00A3E0; width: 20px;"></i> Adres:</p>
+                    <p style="color: #666; font-size: 14px; padding-left: 20px;">Siteler Mahallesi, Necmettin Giritlioğlu Caddesi No:6, Posta Kodu: 35800 Aliağa / İzmir</p>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <p style="font-weight: bold; color: #333; margin-bottom: 5px;"><i class="fa-solid fa-phone" style="color: #00A3E0; width: 20px;"></i> Telefon & Faks:</p>
+                    <p style="color: #666; font-size: 14px; padding-left: 20px;">Tel: +90 (232) 616 12 40<br>Faks: +90 (232) 616 12 48</p>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <p style="font-weight: bold; color: #333; margin-bottom: 5px;"><i class="fa-solid fa-envelope" style="color: #00A3E0; width: 20px;"></i> E-Posta:</p>
+                    <p style="color: #666; font-size: 14px; padding-left: 20px;">info@petkim.com.tr<br>kurumsal.iletisim@petkim.com.tr</p>
+                </div>
+
+                <div class="harita-alani" style="margin-top: 30px; border-radius: 6px; overflow: hidden; border: 1px solid #cbd5e1; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.02);">
+                    <iframe
+                        src="https://www.google.com/maps?q=Petkim+A.%C5%9E.+Alia%C4%9Fa+Genel+M%C3%BCd%C3%BCrl%C3%BCk&output=embed"
+                        width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="form-kutusu" style="background: #ffffff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 4px solid #00A3E0;">
+                <h3 style="color: #004B87; font-size: 22px; margin-bottom: 25px;"><i class="fa-solid fa-envelope-open-text" style="color: #00A3E0; margin-right: 10px;"></i> Bize Yazın</h3>
+                
+                <form id="iletisimFormu" style="display: flex; flex-direction: column; gap: 20px;">
+                    
+                    <div style="display: flex; flex-direction: column; gap: 8px;">
+                        <label for="adSoyad" style="font-weight: 600; color: #4a5568; font-size: 14px;">Ad Soyad <span style="color: #d9534f;">*</span></label>
+                        <input type="text" id="adSoyad" placeholder="Lütfen adınızı ve soyadınızı giriniz" style="padding: 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 14px; outline: none;">
+                    </div>
+
+                    <div style="display: flex; flex-direction: column; gap: 8px;">
+                        <label for="eposta" style="font-weight: 600; color: #4a5568; font-size: 14px;">E-Posta Adresi</label>
+                        <input type="email" id="eposta" placeholder="ornek@firma.com" style="padding: 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 14px; outline: none;">
+                    </div>
+
+                    <div style="display: flex; flex-direction: column; gap: 8px;">
+                        <label for="mesaj" style="font-weight: 600; color: #4a5568; font-size: 14px;">Mesajınız <span style="color: #d9534f;">*</span></label>
+                        <textarea id="mesaj" rows="5" placeholder="Mesajınızı buraya ayrıntılı olarak yazabilirsiniz..." style="padding: 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 14px; outline: none; resize: none;"></textarea>
+                    </div>
+
+                    <button type="submit" style="background-color: #004B87; color: #ffffff; padding: 14px; border: none; border-radius: 4px; font-weight: 600; font-size: 15px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; box-shadow: 0 4px 12px rgba(0, 75, 135, 0.2);">
+                        Mesajı Gönder <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-konteyner">
+            <div class="footer-kolon">
+                <h3>PETKİM A.Ş.</h3>
+                <p>Türkiye'nin ilk ve tek entegre petrokimya üreticisi olarak, SOCAR çatısı altında yerli üretime ve ülke ekonomisine değer katmaya devam ediyoruz.</p>
+                <div class="sosyal-medya">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-kolon">
+                <h3>Kurumsal Menü</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünlerimiz</a></li>
+                    <li><a href="surdurulebilirlik.html">Sürdürülebilirlik</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-kolon">
+                <h3>Müşteri Danışma Hattı</h3>
+                <p style="font-size: 18px; color: #00A3E0; font-weight: bold; margin-bottom: 10px;"><i class="fa-solid fa-headset"></i> 444 9 727</p>
+                <p><i class="fa-solid fa-envelope"></i> info@petkim.com.tr</p>
+                <p><i class="fa-solid fa-location-dot"></i> Siteler Mah. Necmettin Giritlioğlu Cd. SOCAR Türkiye Yönetim Binası No:6/1 Aliağa / İzmir</p>
+            </div>
+        </div>
+
+        <div class="footer-alt">
+            <p>&copy; 2026 Petkim. Tüm hakları saklıdır. | Bu site Eskişehir Osmangazi Üniversitesi Web Tasarım dersi final projesidir.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

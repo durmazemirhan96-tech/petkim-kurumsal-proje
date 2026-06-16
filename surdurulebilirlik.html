@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sürdürülebilirlik - Petkim Kurumsal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="ust-uyari-alani">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <div class="borsa-bandi">
+        <div class="borsa-konteyner">
+            <span class="borsa-etiket"><i class="fa-solid fa-chart-line"></i> BİST CANLI VERİ:</span>
+            <div class="hisse-kutu" id="hisseKutusu">
+                <span class="hisse-kod">PETKM</span>
+                <span class="hisse-fiyat" id="hisseFiyat">24.12 TL</span>
+                <span class="hisse-degisim" id="hisseDegisim">+1.45%</span>
+                <span class="hisse-hacim" id="hisseHacim">Hacim: 1.2B TL</span>
+            </div>
+            <span class="borsa-saat"><i class="fa-regular fa-clock"></i> Anlık Güncelleniyor</span>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="header-konteyner">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/petkim-logo.png" alt="Petkim Logo" class="petkim-img-logo">
+                    <span class="socar-sub">a SOCAR company</span>
+                </a>
+            </div>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünlerimiz</a></li>
+                    <li><a href="surdurulebilirlik.html" class="active">Sürdürülebilirlik</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobil-menu-buton" id="mobilMenuButon">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="ic-sayfa-hero" style="background-image: linear-gradient(rgba(0, 75, 135, 0.85), rgba(0, 40, 75, 0.9)), url('images/slider3.jpg');">
+        <h1>Sürdürülebilir Bir Geleceğe Yatırım Yapıyoruz</h1>
+        <p>Karbon nötr hedeflerimiz ve yeşil enerji yatırımlarımızla, sanayide ekolojik dönüşümün öncüsüyüz.</p>
+    </section>
+
+    <main class="ana-icerik">
+        
+        <section class="bolum-baslik">
+            <h2>Ekolojik Sorumluluk ve Çevre Vizyonu</h2>
+            <p>Sera gazı azaltım projelerimiz, enerji verimliliği ve döngüsel ekonomi modeline dayalı kurumsal stratejilerimiz.</p>
+        </section>
+
+        <div style="display: flex; flex-direction: column; gap: 50px; margin-bottom: 60px;">
+            
+            <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #2ecc71; align-items: center;">
+                <div style="width: 100%; height: 240px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="images/surdurulebilirlik1.jpg" alt="Petkim RES Temiz Enerji" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                    <h3 style="color: #004B87; font-size: 22px; margin-bottom: 10px;"><i class="fa-solid fa-wind" style="color: #2ecc71; margin-right: 10px;"></i> Yeşil Enerji: Petkim RES Yatırımları</h3>
+                    <p style="color: #555; font-size: 14.5px; text-align: justify; line-height: 1.7; margin-bottom: 15px;">
+                        Aliağa üretim yarımadamızda faaliyete geçirdiğimiz <strong>51 MW</strong> kurulu güce sahip Petkim Rüzgar Enerji Santrali (RES) sayesinde, entegre fabrikalarımızın ihtiyaç duyduğu elektrik enerjisinin önemli bir kısmını tamamen doğa dostu ve yenilenebilir kaynaklardan karşılıyoruz. Bu dev yatırım, her yıl binlerce ton karbondioksit salınımının önüne geçmektedir.
+                    </p>
+                    <div style="background: #f8f9fa; padding: 12px; border-radius: 4px; font-size: 13.5px; color: #4a5568;">
+                        <strong>Sürdürülebilirlik Hedefi:</strong> 2030 yılına kadar üretimde kullanılan iç enerji kaynaklarının yenilenebilir payını %30 artırarak karbon yoğunluğunu kademeli olarak düşürmek.
+                    </div>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #2ecc71; align-items: center;">
+                <div style="width: 100%; height: 240px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="images/surdurulebilirlik2.jpg" alt="Döngüsel Ekonomi Sıfır Atık" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                    <h3 style="color: #004B87; font-size: 22px; margin-bottom: 10px;"><i class="fa-solid fa-recycle" style="color: #2ecc71; margin-right: 10px;"></i> Sıfır Atık ve Döngüsel Ekonomi Yönetimi</h3>
+                    <p style="color: #555; font-size: 14.5px; text-align: justify; line-height: 1.7; margin-bottom: 15px;">
+                        Çevre, Şehircilik ve İklim Değişikliği Bakanlığı standartlarına tam uyumlu altyapımızla, tesislerimizden çıkan endüstriyel atıkları kaynağında %98 oranında ayrıştırıyoruz. Geliştirdiğimiz döngüsel ekonomi projeleri sayesinde plastik, metal ve sıvı yan ürünlerin geri kazanımını sağlayarak ekosisteme yeniden kazandırıyoruz.
+                    </p>
+                    <div style="background: #f8f9fa; padding: 12px; border-radius: 4px; font-size: 13.5px; color: #4a5568;">
+                        <strong>Sertifikasyon Başarısı:</strong> Tüm üretim komplekslerimizde T.C. Platin Kategori Sıfır Atık Belgesi standartları sürdürülmektedir.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <section class="atik-basvuru-alani" style="background: #ffffff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 60px; border-top: 4px solid #2ecc71;">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <h3 style="color: #004B87; font-size: 24px; font-weight: 700; margin-bottom: 10px;"><i class="fa-solid fa-dumpster-fire" style="color: #2ecc71;"></i> Endüstriyel Atık Alım & Değerlendirme Başvurusu</h3>
+                <p style="color: #666; font-size: 14px; max-width: 700px; margin: 0 auto;">Çevre mevzuatları ve döngüsel ekonomi kapsamında, lisanslı kuruluşunuzun endüstriyel ve polimer atıklarının Petkim geri dönüşüm tesislerinde değerlendirilmesi için kurumsal başvuru formunu doldurabilirsiniz.</p>
+            </div>
+
+            <form style="max-width: 700px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div>
+                        <label style="display: block; font-size: 13px; font-weight: 600; color: #333; margin-bottom: 5px;">Firma Resmi Ünvanı *</label>
+                        <input type="text" placeholder="Örn: ABC Geri Dönüşüm A.Ş." required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px;">
+                    </div>
+                    <div>
+                        <label style="display: block; font-size: 13px; font-weight: 600; color: #333; margin-bottom: 5px;">Çevre Bakanlığı Lisans No *</label>
+                        <input type="text" placeholder="Örn: LNS-98754" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px;">
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div>
+                        <label style="display: block; font-size: 13px; font-weight: 600; color: #333; margin-bottom: 5px;">Atık Türü / Grubu *</label>
+                        <select required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; background: #fff;">
+                            <option value="">Seçiniz...</option>
+                            <option value="polimer">Polimer ve Plastik Bazlı Atıklar</option>
+                            <option value="kimyasal">Endüstriyel Sıvı / Kimyasal Atıklar</option>
+                            <option value="ambalaj">Hafif ve Ağır Hizmet Ambalaj Atıkları</option>
+                            <option value="diger">Diğer Geri Dönüştürülebilir Çizgiler</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="display: block; font-size: 13px; font-weight: 600; color: #333; margin-bottom: 5px;">Aylık Ortalama Miktar (Ton) *</label>
+                        <input type="number" placeholder="Örn: 25" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px;">
+                    </div>
+                </div>
+
+                <div>
+                    <label style="display: block; font-size: 13px; font-weight: 600; color: #333; margin-bottom: 5px;">Yetkili İletişim E-Posta *</label>
+                    <input type="email" placeholder="ornek@firma.com" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px;">
+                </div>
+
+                <div>
+                    <label style="display: block; font-size: 13px; font-weight: 600; color: #333; margin-bottom: 5px;">Atık Teknik Analiz Özeti ve Açıklama</label>
+                    <textarea rows="4" placeholder="Atığın kimyasal içeriği, form yapısı ve nem oranı gibi teknik detayları buraya yazınız..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; resize: vertical;"></textarea>
+                </div>
+
+                <div style="display: flex; align-items: center; gap: 10px; margin-top: 5px;">
+                    <input type="checkbox" id="kvkkOnay" required style="width: 16px; height: 16px; cursor: pointer;">
+                    <label for="kvkkOnay" style="font-size: 12px; color: #666; cursor: pointer;">Petkim Çevre Yönetim Portalı KVKK Politikası'nı okudum, şirket verilerimizin analiz edilmesini onaylıyorum.</label>
+                </div>
+
+                <button type="submit" style="background: #2ecc71; color: #fff; padding: 12px 25px; border: none; border-radius: 4px; font-size: 15px; font-weight: bold; cursor: pointer; transition: background 0.3s; margin-top: 10px; align-self: flex-start;">
+                    <i class="fa-solid fa-paper-plane"></i> Başvuru Dosyasını Gönder
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-konteyner">
+            <div class="footer-kolon">
+                <h3>PETKİM A.Ş.</h3>
+                <p>Türkiye'nin ilk ve tek entegre petrokimya üreticisi olarak, SOCAR çatısı altında yerli üretime ve ülke ekonomisine değer katmaya devam ediyoruz.</p>
+                <div class="sosyal-medya">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-kolon">
+                <h3>Kurumsal Menü</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünlerimiz</a></li>
+                    <li><a href="surdurulebilirlik.html">Sürdürülebilirlik</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-kolon">
+                <h3>Müşteri Danışma Hattı</h3>
+                <p style="font-size: 18px; color: #00A3E0; font-weight: bold; margin-bottom: 10px;"><i class="fa-solid fa-headset"></i> 444 9 727</p>
+                <p><i class="fa-solid fa-envelope"></i> info@petkim.com.tr</p>
+                <p><i class="fa-solid fa-location-dot"></i> Siteler Mah. Necmettin Giritlioğlu Cd. SOCAR Türkiye Yönetim Binası No:6/1 Aliağa / İzmir</p>
+            </div>
+        </div>
+
+        <div class="footer-alt">
+            <p>&copy; 2026 Petkim. Tüm hakları saklıdır. | Bu site Eskişehir Osmangazi Üniversitesi Web Tasarım dersi final projesidir.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ürün Gruplarımız - Petkim Kurumsal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="ust-uyari-alani">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <div class="borsa-bandi">
+        <div class="borsa-konteyner">
+            <span class="borsa-etiket"><i class="fa-solid fa-chart-line"></i> BİST CANLI VERİ:</span>
+            <div class="hisse-kutu" id="hisseKutusu">
+                <span class="hisse-kod">PETKM</span>
+                <span class="hisse-fiyat" id="hisseFiyat">24.12 TL</span>
+                <span class="hisse-degisim" id="hisseDegisim">+1.45%</span>
+                <span class="hisse-hacim" id="hisseHacim">Hacim: 1.2B TL</span>
+            </div>
+            <span class="borsa-saat"><i class="fa-regular fa-clock"></i> Anlık Güncelleniyor</span>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="header-konteyner">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/petkim-logo.png" alt="Petkim Logo" class="petkim-img-logo">
+                    <span class="socar-sub">a SOCAR company</span>
+                </a>
+            </div>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html" class="active">Ürünlerimiz</a></li>
+                    <li><a href="surdurulebilirlik.html">Sürdürülebilirlik</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobil-menu-buton" id="mobilMenuButon">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="ic-sayfa-hero" style="background-image: linear-gradient(rgba(0, 75, 135, 0.85), rgba(0, 40, 75, 0.9)), url('images/slider2.jpg');">
+        <h1>Geniş Ürün Yelpazemiz ve Endüstriyel Çözümler</h1>
+        <p>Sanayinin kalbinde yer alan 15 entegre fabrikamızla küresel standartlarda tescilli hammadde üretiyoruz.</p>
+    </section>
+
+    <main class="ana-icerik">
+        
+        <section class="bolum-baslik">
+            <h2>Petrokimyasal Hammadde Kataloğu</h2>
+            <p>Aliağa entegre tesislerimizde uluslararası standartlara uygun üretilen polimer ve kimyasal ürünlerin teknik detayları.</p>
+        </section>
+
+        <div style="display: flex; flex-direction: column; gap: 40px; margin-bottom: 60px;">
+            
+            <div class="urun-liste-kart" style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #004B87; align-items: center;">
+                <div style="width: 100%; height: 200px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="images/urun-aype.jpg" alt="Alçak Yoğunluk Polietilen" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                    <h3 style="color: #004B87; font-size: 20px; margin-bottom: 10px;"><i class="fa-solid fa-box-open" style="color: #00A3E0; margin-right: 10px;"></i> Alçak Yoğunluk Polietilen (AYPE) - Ticari Adı: PETİLEN</h3>
+                    <p style="color: #555; font-size: 14px; text-align: justify; line-height: 1.6; margin-bottom: 12px;">
+                        Yüksek basınç teknolojisi kullanılarak üretilen <strong>PETİLEN (AYPE)</strong>, moleküler yapısındaki dallanmalar sayesinde mükemmel bir esneklik, işlenebilirlik ve düşük gaz geçirgenliği sunar. Gıda ambalajlama standartlarına %100 uygundur.
+                    </p>
+                    <div style="background: #f8f9fa; padding: 10px; border-radius: 4px; font-size: 13px; color: #4a5568;">
+                        <strong>Sektörel Kullanım Alanları:</strong> Tarımsal sera örtüleri imalatı, ağır hizmet torbaları, gıda paketleme streçleri ve shrink filmler.
+                    </div>
+                </div>
+            </div>
+
+            <div class="urun-liste-kart" style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #00A3E0; align-items: center;">
+                <div style="width: 100%; height: 200px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="images/urun-pp.jpg" alt="Polipropilen" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                    <h3 style="color: #004B87; font-size: 20px; margin-bottom: 10px;"><i class="fa-solid fa-fill-drip" style="color: #00A3E0; margin-right: 10px;"></i> Polipropilen (PP) - Ticari Adı: PETOPLEN</h3>
+                    <p style="color: #555; font-size: 14px; text-align: justify; line-height: 1.6; margin-bottom: 12px;">
+                        <strong>PETOPLEN (PP)</strong>; yüksek erime sıcaklığı, kimyasal çözücülere karşı mükemmel direnci ve yüksek yorulma dayanımı sayesinde plastik enjeksiyon sektöründe en çok tercih edilen stratejik polimerdir.
+                    </p>
+                    <div style="background: #f8f9fa; padding: 10px; border-radius: 4px; font-size: 13px; color: #4a5568;">
+                        <strong>Sektörel Kullanım Alanları:</strong> Sentetik endüstriyel çuval imalatı, halı ipliği elyafı, mutfak eşyaları ve otomotiv plastik aksamları.
+                    </div>
+                </div>
+            </div>
+
+            <div class="urun-liste-kart" style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #004B87; align-items: center;">
+                <div style="width: 100%; height: 200px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="images/urun-pvc.jpg" alt="Polivinil Klorür" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                    <h3 style="color: #004B87; font-size: 20px; margin-bottom: 10px;"><i class="fa-solid fa-faucet-drip" style="color: #00A3E0; margin-right: 10px;"></i> Polivinil Klorür (PVC) - Ticari Adı: PETVİNİL</h3>
+                    <p style="color: #555; font-size: 14px; text-align: justify; line-height: 1.6; margin-bottom: 12px;">
+                        Süspansiyon yöntemiyle üretilen <strong>PETVİNİL (PVC)</strong>, zorlu dış hava koşullarına dayanıklılığı, alev geciktirici yapısı ve aşınma mukavemetiyle yapı-inşaat sektörünün ana malzemesidir.
+                    </p>
+                    <div style="background: #f8f9fa; padding: 10px; border-radius: 4px; font-size: 13px; color: #4a5568;">
+                        <strong>Sektörel Kullanım Alanları:</strong> Temiz ve atık su basınçlı altyapı boruları, pencere/kapı doğrama profilleri ve kablo izolasyon kanalları.
+                    </div>
+                </div>
+            </div>
+
+            <div class="urun-liste-kart" style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #2ecc71; align-items: center;">
+                <div style="width: 100%; height: 200px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="images/urun-meg.jpg" alt="Monoetilen Glikol" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                    <h3 style="color: #004B87; font-size: 20px; margin-bottom: 10px;"><i class="fa-solid fa-flask-vial" style="color: #2ecc71; margin-right: 10px;"></i> Monoetilen Glikol (MEG) - Sıvı Kimyasal</h3>
+                    <p style="color: #555; font-size: 14px; text-align: justify; line-height: 1.6; margin-bottom: 12px;">
+                        Etilen oksidin hidrasyonuyla elde edilen <strong>Monoetilen Glikol (MEG)</strong>, berrak, renksiz ve kokusuz sıvı bir kimyasaldır. Polyester bazlı ambalaj (PET şişe) teknolojisinde ve endüstriyel soğutma sistemlerinde donma önleyici (antifriz) temel bileşen olarak kritik bir öneme sahiptir.
+                    </p>
+                    <div style="background: #f8f9fa; padding: 10px; border-radius: 4px; font-size: 13px; color: #4a5568;">
+                        <strong>Sektörel Kullanım Alanları:</strong> PET şişe ve meşrubat ambalajı imalatı, otomotiv antifrizleri, endüstriyel soğutma sıvıları ve solvent çözücü imalatı.
+                    </div>
+                </div>
+            </div>
+
+            <div class="urun-liste-kart" style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #2ecc71; align-items: center;">
+                <div style="width: 100%; height: 200px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="images/urun-pta.jpg" alt="Saf Tereftalik Asit" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                    <h3 style="color: #004B87; font-size: 20px; margin-bottom: 10px;"><i class="fa-solid fa-shirt" style="color: #2ecc71; margin-right: 10px;"></i> Saf Tereftalik Asit (PTA) - Elyaf Hammaddesi</h3>
+                    <p style="color: #555; font-size: 14px; text-align: justify; line-height: 1.6; margin-bottom: 12px;">
+                        Paraksilenin katalitik oksidasyonu ile üretilen <strong>Saf Tereftalik Asit (PTA)</strong>, tekstil endüstrisini besleyen en temel yapı taşıdır. Polyester elyaf ve sentetik iplik üretiminin ana girdisi olup, tekstilde yüksek mukavemet ve esneklik sağlayan polimer zincirlerinin oluşumunu sağlar.
+                    </p>
+                    <div style="background: #f8f9fa; padding: 10px; border-radius: 4px; font-size: 13px; color: #4a5568;">
+                        <strong>Sektörel Kullanım Alanları:</strong> Polyester elyaf üretimi, sentetik tekstil iplikleri, endüstriyel dokuma kumaşlar ve film kaplamaları.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <section class="lojistik-bolumu" style="margin-top: 60px; margin-bottom: 40px;">
+            <div class="bolum-baslik">
+                <h2>Lojistik ve Dağıtım Ağlarımız</h2>
+                <p>Üretilen petrokimyasal hammaddeleri, Türkiye ve dünya pazarlarına kesintisiz, emniyetli ve entegre üç ana kanalla ulaştırıyoruz.</p>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 30px;">
+                <div class="urun-liste-kart" style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 25px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-right: 5px solid #004B87; align-items: center;">
+                    <div style="width: 100%; height: 160px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <img src="images/lojistik-deniz.jpg" alt="Deniz Lojistiği SOCAR Terminal" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div>
+                        <h4 style="color: #004B87; font-size: 17px; margin-bottom: 6px;"><i class="fa-solid fa-ship" style="color: #00A3E0; margin-right: 8px;"></i> Deniz Yolu Taşımacılığı (SOCAR Terminal)</h4>
+                        <p style="color: #666; font-size: 13px; text-align: justify; line-height: 1.5; margin-bottom: 0;">
+                            Ege Bölgesi'nin en büyük entegre konteyner limanı olan SOCAR Terminal altyapısını kullanarak, ürettiğimiz sıvı ve dökme polimer hammaddeleri dünya standartlarında bir liman operasyonuyla küresel pazarlara ihraç ediyoruz.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="urun-liste-kart" style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 25px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-right: 5px solid #00A3E0; align-items: center;">
+                    <div style="width: 100%; height: 160px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <img src="images/lojistik-demiryolu.jpg" alt="Demiryolu Lojistiği" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div>
+                        <h4 style="color: #004B87; font-size: 17px; margin-bottom: 6px;"><i class="fa-solid fa-train-subway" style="color: #00A3E0; margin-right: 8px;"></i> Entegre Demir Yolu Ağı</h4>
+                        <p style="color: #666; font-size: 13px; text-align: justify; line-height: 1.5; margin-bottom: 0;">
+                            Aliağa entegre tesislerimizin içine kadar uzanan ulusal demir yolu bağlantı hatlarımız sayesinde dökme ürünlerimizi Anadolu'daki sanayi şehirlerine en ekonomik ve çevre dostu lojistik modeliyle sevk ediyoruz.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="urun-liste-kart" style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; background: #ffffff; padding: 25px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-right: 5px solid #004B87; align-items: center;">
+                    <div style="width: 100%; height: 160px; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <img src="images/lojistik-karayolu.jpg" alt="Karayolu Lojistiği" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div>
+                        <h4 style="color: #004B87; font-size: 17px; margin-bottom: 6px;"><i class="fa-solid fa-truck-moving" style="color: #00A3E0; margin-right: 8px;"></i> Kara Yolu & Tanker Dağıtım Filosu</h4>
+                        <p style="color: #666; font-size: 13px; text-align: justify; line-height: 1.5; margin-bottom: 0;">
+                            Sıvı kimyasalların emniyetle taşınması için uluslararası ADR standartlarına %100 uyumlu dev tanker filomuzla yurt içindeki fabrikalara tam zamanında hammadde arzı sağlıyoruz.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-konteyner">
+            <div class="footer-kolon">
+                <h3>PETKİM A.Ş.</h3>
+                <p>Türkiye'nin ilk ve tek entegre petrokimya üreticisi olarak, SOCAR çatısı altında yerli üretime ve ülke ekonomisine değer katmaya devam ediyoruz.</p>
+                <div class="sosyal-medya">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-kolon">
+                <h3>Kurumsal Menü</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünlerimiz</a></li>
+                    <li><a href="surdurulebilirlik.html">Sürdürülebilirlik</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-kolon">
+                <h3>Müşteri Danışma Hattı</h3>
+                <p style="font-size: 18px; color: #00A3E0; font-weight: bold; margin-bottom: 10px;"><i class="fa-solid fa-headset"></i> 444 9 727</p>
+                <p><i class="fa-solid fa-envelope"></i> info@petkim.com.tr</p>
+                <p><i class="fa-solid fa-location-dot"></i> Siteler Mah. Necmettin Giritlioğlu Cd. SOCAR Türkiye Yönetim Binası No:6/1 Aliağa / İzmir</p>
+            </div>
+        </div>
+
+        <div class="footer-alt">
+            <p>&copy; 2026 Petkim. Tüm hakları saklıdır. | Bu site Eskişehir Osmangazi Üniversitesi Web Tasarım dersi final projesidir.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
